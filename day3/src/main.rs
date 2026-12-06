@@ -99,23 +99,25 @@ fn main() -> io::Result<()> {
                     &matrix,
                 );
 
+                /* UNCOMMENT FOR PART ONE
+                if let Some(square) = sq {
+                    sqrs.push(square);
+                }
+                */
+
+                /* UNCOMMENT FOR PART TWO
                 for g in 0..size_mult {
                     let sq_rotate = rotate(x, y, &matrix, size_mult, g);
                     if let Some(square) = sq_rotate {
                         sqrs.push(square);
                     }
                 }
-
-                /*
-                               if let Some(square) = sq {
-                                   sqrs.push(square);
-                               }
                 */
             }
         }
     }
 
-    println!("SOLUTION - PART ONE {}", sqrs.len());
+    println!("SOLUTION {}", sqrs.len());
     Ok(())
 }
 
